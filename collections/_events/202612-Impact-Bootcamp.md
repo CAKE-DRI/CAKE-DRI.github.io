@@ -5,7 +5,7 @@ categories:
   - Bootcamp
 group: events
 start_date: 2026-12-15
-date: 2027-12-17
+date: 2026-12-17
 layout: event
 image: "https://shareing-dri.github.io/assets/images/logo.png"
 web-page: https://shareing-dri.github.io/events/202612_Bootcamp/
