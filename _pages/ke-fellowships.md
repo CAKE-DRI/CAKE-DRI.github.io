@@ -55,7 +55,7 @@ The following reviewing criteria will be applied:
 
 **Applications are currently closed. Thanks to everyone who applied to be a DRI KE Fellow so far!**
 
-Applications for the fourth cohort are expected to open in March/April 2027.
+<!--Applications for the fourth cohort are expected to open in March/April 2027.-->
 
 <!--To apply, please fill in the form below and submit until 12.11.2026. You will be notified of the outcome by 14.12.2026, and the fellowship term will start on 01.01.2027.--> 
 
