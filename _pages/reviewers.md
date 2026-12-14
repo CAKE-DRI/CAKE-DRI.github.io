@@ -14,20 +14,22 @@ Our current CAKE Reviewing Committee are
 - Sam Bland (SEI University of York & N8CIR)
 - Eleanor Broadway (EPCC, University of Edinburgh)
 - Nick Brown (EPCC, University of Edinburgh)
+- Abhijeet Dada Mote (Lead Python AI Engineer, PSF Diversity & Inclusion Workgroup Volunteer)
+
 - Michael Donnay (University of Southampton, Software Sustainability Institute)
 - Eva Fernandez Amez (Durham University) 
 - John Fozard (Lancaster University)
 - Danny Garside (Digital Research Academy)
 - Andrew Gillen (University of Glasgow)
 - Cassandra Gould van Praag (RCM Cooperative)
+- Cheuk Lun Ko (MathWorks)
 - Jenny McHugh (UK-Ireland Digital Humanities Association / School of Advanced Study, University of London)
 - Oscar Seip (University of Manchester, Software Sustainability Institute)
 - Michael Umeokoli (Manchester Metropolitan University)
 - Joe Wallwork (University of Cambridge, ICCS)
 - Marion Weinzierl (University of Cambridge, ICCS)
 - Tobias Weinzierl (Durham University)
-- Abhijeet Dada Mote (Lead Python AI Engineer, PSF Diversity & Inclusion Workgroup Volunteer)
-- Cheuk Lun Ko (MathWorks)
+- Eirini Zormpa (University College London)
 
 Some reviewers might not have agreed to be listed here, and are therefore missing from this list.
 
