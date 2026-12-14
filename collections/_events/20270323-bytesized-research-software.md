@@ -1,6 +1,6 @@
 ---
 title: "ByteSized dRTP: Research software: definition, dissemination, evaluation "
-icon_alt: ByteSized dRTP: Research software: definition, dissemination, evaluation 
+icon_alt: "ByteSized dRTP: Research software: definition, dissemination, evaluation" 
 categories:
   - National
 group: events
