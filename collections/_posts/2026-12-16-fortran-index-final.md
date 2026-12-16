@@ -134,3 +134,5 @@ the outset of the project. Provided we are able to tie up the last few loose
 ends, I feel that we will have improved the Fortran-lang website sufficiently
 that it is of great use to the community and facilitates knowledge exchange
 effectively.
+
+*Photo credit to [Chris Foster](https://www.chrisfosterphotography.com).*
