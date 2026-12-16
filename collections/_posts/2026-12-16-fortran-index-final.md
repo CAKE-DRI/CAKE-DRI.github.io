@@ -75,7 +75,8 @@ in the post-event feedback form.
 > regular thing each year even. [...] The venue was great and I loved the demo
 > of the Manchester Baby in the drinks reception. The museum volunteers were
 > excellent and really knew their stuff. Great event all round!
-> - Anonymous
+>
+> Anonymous
 
 There was some negative feedback, particularly around the online experience
 being somewhat limited, which we will certainly take onboard for future events.
@@ -88,7 +89,8 @@ Fortran community, word of mouth and email still trumps web promotion.
 > Thank you for organizing it and inviting me, I made lots of really good
 > connections to people and are starting new collaborations, so it was well
 > worth my time.
-> - Anonymous
+>
+> Anonymous
 
 ## Fortran index hackathon series
 
