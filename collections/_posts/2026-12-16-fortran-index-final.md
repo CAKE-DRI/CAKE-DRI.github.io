@@ -115,7 +115,7 @@ Fortran-lang's [package index](https://fortran-lang.org/packages/) and
 integrating the package index with the
 [Fortran package manger (fpm)](https://fpm.fortran-lang.org/).
 
-![Ondřej Čertík and Andrew Brown getting stuck in during the Fortran index hackathon](/assets/images/Fortran_index_in_person.jpg)
+![In-person Fortran index hackathon](/assets/images/Fortran_index_in_person.jpg)
 Ondřej Čertík and Andrew Brown getting stuck in during the Fortran index hackathon
 
 The hackathon was productive and it seemed like the 11 attendees were engaged
