@@ -24,7 +24,8 @@ recently, it has contributed towards
 [Fortran's 70th birthday celebrations](https://www.cake.ac.uk/news/fortran-birthday/)
 in early December.
 
-![Birthday cake at the 'Celebrating 70 years of Fortran' event](/assets/imagesFortran_birthday_cake.jpg)
+![Birthday cake at the 'Celebrating 70 years of Fortran' event](/assets/images/Fortran_birthday_cake.jpg)
+Birthday cake at the 'Celebrating 70 years of Fortran' event
 
 ## Celebrating 70 years of Fortran
 
@@ -42,6 +43,7 @@ milestone event with 100 in-person signups. The event also received funding from
 OpenMP (who paid for the cake), ICCS, and from CAKE through my fellowship.
 
 ![Joe giving the introduction](/assets/images/Fortran_birthday_Joe_intro.jpg)
+Joe giving the introduction
 
 The event was scheduled for the late-afternoon and early evening, both to allow
 remote participants to dial in from the US at a reasonable hour and because we
@@ -63,7 +65,8 @@ In the evening, we went downstairs to the exhibition hall for a drinks reception
 1940s experimental computer by museum volunteers, as well as access to various
 other exhibits.
 
-![Damian Rouson giving the keynote talk](Damian_Rouson.jpg)
+![Damian Rouson giving the keynote talk](/assets/images/Damian_Rouson.jpg)
+Damian Rouson giving the keynote talk
 
 The event was generally well received. We heard good feedback both in-person and
 in the post-event feedback form.
@@ -72,7 +75,8 @@ in the post-event feedback form.
 > regular thing each year even. [...] The venue was great and I loved the demo
 > of the Manchester Baby in the drinks reception. The museum volunteers were
 > excellent and really knew their stuff. Great event all round!
-> - Anonymous
+>
+> Anonymous
 
 There was some negative feedback, particularly around the online experience
 being somewhat limited, which we will certainly take onboard for future events.
@@ -85,7 +89,8 @@ Fortran community, word of mouth and email still trumps web promotion.
 > Thank you for organizing it and inviting me, I made lots of really good
 > connections to people and are starting new collaborations, so it was well
 > worth my time.
-> - Anonymous
+>
+> Anonymous
 
 ## Fortran index hackathon series
 
@@ -110,7 +115,8 @@ Fortran-lang's [package index](https://fortran-lang.org/packages/) and
 integrating the package index with the
 [Fortran package manger (fpm)](https://fpm.fortran-lang.org/).
 
-![Ondřej Čertík and Andrew Brown getting stuck in during the Fortran index hackathon](Fortran_index_in_person.jpg)
+![Ondřej Čertík and Andrew Brown getting stuck in during the Fortran index hackathon](/assets/images/Fortran_index_in_person.jpg)
+Ondřej Čertík and Andrew Brown getting stuck in during the Fortran index hackathon
 
 The hackathon was productive and it seemed like the 11 attendees were engaged
 and had fun. The feedback form revealed that some of the newcomer attendees
